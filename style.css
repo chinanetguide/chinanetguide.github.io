@@ -110,3 +110,5 @@ ol.check li::before{border-color:var(--primary);background:var(--soft)}
 .note{border-left:6px solid var(--accent);border:2px solid #f5dc86;border-left:6px solid var(--accent-d)}
 footer{background:var(--soft);border-top:5px solid var(--accent)}
 @media (prefers-color-scheme:dark){.cards3 .help:nth-child(n){background:var(--soft);color:var(--primary);border-color:var(--line)}.back,.order p,.note{border-color:#4a4220}.hero-img{border-color:var(--surface)}}
+
+.cap{margin:6px 4px 0;font-size:.78rem;text-align:right;color:inherit;opacity:.65}
